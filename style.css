@@ -1,0 +1,139 @@
+/* General Layout */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #9333ea, #ec4899);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container */
+.login-container {
+  display: flex;
+  width: 800px;
+  height: 500px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Left Panel */
+.login-panel {
+  flex: 1;
+  background: white;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-panel h2 {
+  margin-bottom: 10px;
+}
+
+.container {
+  display:flex;
+}
+
+.h2 {
+  display: flex;
+  margin-right: 10px;
+  align-items: center;   /* vertically center text + logo */
+  justify-content: space-between; /* push text left, logo right */
+}
+
+.form-text {
+  display: inline-block;
+}
+
+.login-image {
+  margin-left: 20px; /* space between text and logo */
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;   /* space between text and logo */
+}
+
+.role-switch {
+  display: flex;
+  gap: 10px;
+  margin: 0px 0;
+}
+
+.role-btn {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #ddd;
+  transition: 0.3s;
+}
+
+.role-btn.active {
+  background: linear-gradient(to right, #3b82f6, #9333ea);
+  color: white;
+}
+
+.role-btn:hover {
+  background: #bbb;
+}
+
+.input-group {
+  margin-bottom: 15px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(to right, #3b82f6, #9333ea);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.google-btn {
+  width: 100%;
+  padding: 12px;
+  background: #db4437;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* Right Panel */
+.signup-panel {
+  flex: 1;
+  background: linear-gradient(to right, #9333ea, #ec4899);
+  color: white;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.signup-btn {
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: white;
+  color: #9333ea;
+  font-size: 16px;
+  cursor: pointer;
+}
